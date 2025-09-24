@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>RuizAir - Reserva tu vuelo</title>
+
+    <!-- ✅ SEO Básico -->
+    <meta name="description" content="Reserva tus vuelos en RuizAir. Vuela con confianza y comodidad en Colombia. Encuentra pasajes baratos y selecciona tu asiento online.">
+    <meta name="keywords" content="vuelos, aerolínea, pasajes baratos, RuizAir, viajar, Colombia, boletos de avión">
+    <meta name="author" content="RuizAir">
+    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ✅ URL canónica -->
+    <link rel="canonical" href="https://www.ruizair.com/">
+
+    <!-- ✅ Open Graph (para compartir en redes sociales) -->
+    <meta property="og:title" content="RuizAir - Reserva tu vuelo">
+    <meta property="og:description" content="Reserva tus vuelos en RuizAir y disfruta de la mejor experiencia de viaje en Colombia.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ruizair.com/">
+    <meta property="og:image" content="https://www.ruizair.com/logo.png">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, #cce7ff, #f0f8ff);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(to right, #005580, #0073e6);
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+
+        .slogan {
+            font-style: italic;
+            margin: 5px 0;
+        }
+
+        .slogan2 {
+            font-weight: bold;
+            margin: 5px 0 15px;
+        }
+
+        form, .flight-results, .payment-section, .seat-selection {
+            background-color: #ffffff;
+            padding: 20px;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 700px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #005580;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            color: #004466;
+        }
+
+        select, input[type="date"], input[type="number"], 
+        input[type="text"], input[type="email"], input[type="tel"], input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1em;
+        }
+
+        input[type="submit"] {
+            background: #0073e6;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background: #005580;
+        }
+
+        .flight-option {
+            border-bottom: 1px solid #ccc;
+            padding: 12px 0;
+        }
+
+        .flight-option button {
+            background: #00cc66;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            margin-top: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .flight-option button:hover {
+            background: #00994d;
+        }
+
+        .seat-row {
+            display: flex;
+            justify-content: center;
+            margin: 5px 0;
+        }
+
+        .seat {
+            width: 40px;
+            height: 40px;
+            margin: 2px;
+            text-align: center;
+            line-height: 40px;
+            border: 1px solid #333;
+            border-radius: 6px;
+            cursor: pointer;
+            background-color: #fff;
+            transition: background-color 0.3s;
+        }
+
+        .seat.occupied {
+            background-color: #ff4d4d;
+            cursor: not-allowed;
+            color: white;
+        }
+
+        .seat.selected {
+            background-color: #00cc66;
+            color: white;
+        }
+
+        .aisle {
+            width: 40px;
+            height: 40px;
+            margin: 2px;
+            visibility: hidden;
+        }
+
+        .nose {
+            width: 70px;
+            height: 70px;
+            border-radius: 50% 50% 0 0;
+            background-color: #0073e6;
+            margin: 0 auto 10px;
+        }
+
+        .tail {
+            width: 50px;
+            height: 20px;
+            background-color: #0073e6;
+            margin: 10px auto 0;
+        }
+
+        .resumen {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #005580;
+        }
+
+        footer {
+            background: #005580;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>✈️ RuizAir</h1>
+        <p class="slogan">Vuela con confianza. Vuela con RuizAir.</p>
+        <p class="slogan2">Volamos por Colombia contigo</p>
+    </header>
+
+    <!-- Formulario de búsqueda -->
+    <form id="searchForm">
+        <h2>Reserva tu vuelo</h2>
+        <label for="origen">Origen:</label>
+        <select id="origen" required>
+            <opt
